@@ -1,0 +1,34 @@
+ai-live-streaming-demos/
+│
+├── 📖 文档
+│   ├── README.md              # 项目总览
+│   ├── QUICKSTART.md          # 快速开始（5分钟上手）
+│   └── DEMOS.md               # 详细说明（深入了解）
+│
+├── 🎬 Demo脚本（按顺序运行）
+│   ├── 01_ai_topic_generator.py    # AI生成直播话题
+│   ├── 02_tts_voice.py             # 文字转语音
+│   ├── 03_simple_avatar.py         # 简单虚拟形象
+│   ├── 04_lipsync_demo.py          # 嘴型同步
+│   └── 05_integrated_demo.py       # 完整整合流程
+│
+├── 🔧 配置文件
+│   ├── requirements.txt       # Python依赖列表
+│   ├── .env.example          # API密钥配置示例
+│   ├── .gitignore            # Git忽略规则
+│   └── install.sh            # 一键安装脚本
+│
+└── 📁 output/                # 输出目录（运行后自动生成）
+    ├── topics_*.json         # AI生成的话题
+    ├── voice_*.mp3           # 语音文件
+    ├── avatar_*.png          # 虚拟形象图片
+    ├── *_frames/             # 动画帧序列
+    └── *.mp4                 # 生成的视频
+
+推荐运行顺序：
+1️⃣  阅读 QUICKSTART.md（5分钟）
+2️⃣  运行 install.sh 安装依赖
+3️⃣  运行 Demo 2（最简单，效果最好）
+4️⃣  运行 Demo 1（AI生成话题）
+5️⃣  运行 Demo 5（完整流程）
+6️⃣  阅读 DEMOS.md（深入理解）
